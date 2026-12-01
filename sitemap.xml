@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://kk8bd.news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.news/"/>
@@ -146,6 +146,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.news/spot-fake-kk8-sites.html"/>
   </url>
   <url>
+    <loc>https://kk8bd.news/blog.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.news/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.news/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.news/blog.html"/>
+  </url>
+  <url>
+    <loc>https://kk8bd.news/blog/fake-kk8-customer-service.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.news/blog/fake-kk8-customer-service.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.news/en/blog/fake-kk8-customer-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.news/blog/fake-kk8-customer-service.html"/>
+  </url>
+  <url>
     <loc>https://kk8bd.news/en/login-guide.html</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -156,7 +174,7 @@
   </url>
   <url>
     <loc>https://kk8bd.news/en/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.news/"/>
@@ -288,5 +306,23 @@
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.news/spot-fake-kk8-sites.html"/>
     <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.news/en/spot-fake-kk8-sites.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.news/spot-fake-kk8-sites.html"/>
+  </url>
+  <url>
+    <loc>https://kk8bd.news/en/blog.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.news/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.news/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.news/blog.html"/>
+  </url>
+  <url>
+    <loc>https://kk8bd.news/en/blog/fake-kk8-customer-service.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.news/blog/fake-kk8-customer-service.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.news/en/blog/fake-kk8-customer-service.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.news/blog/fake-kk8-customer-service.html"/>
   </url>
 </urlset>

@@ -450,6 +450,68 @@
         "h1": "How to Spot Fake KK8 Sites — Clone Domain Warning",
         "meta": "How to recognise clone sites using the KK8 name in Bangladesh — domain checks, licence checks and a checklist for staying safe."
       }
+    },
+    {
+      "slug": "blog",
+      "template": "content",
+      "tier": 3,
+      "pageClass": "content",
+      "priority": "0.6",
+      "changefreq": "weekly",
+      "primaryKeyword": "kk8 review blog",
+      "secondary": [
+        "kk8 guide bangladesh",
+        "kk8 analysis"
+      ],
+      "title": "KK8 রিভিউ ব্লগ — গাইড ও বিশ্লেষণ | বাংলাদেশ",
+      "h1": "KK8 রিভিউ ব্লগ — বাংলাদেশের প্লেয়ারদের জন্য গাইড ও বিশ্লেষণ",
+      "meta": "KK8 নিয়ে বাংলাদেশের প্লেয়ারদের প্রশ্নের উত্তর: নিরাপত্তা, প্রতারণা থেকে সতর্কতা, পেমেন্ট ও অফারের শর্ত — প্রতিটি তথ্য প্রকাশের দিন অফিসিয়াল প্ল্যাটফর্মে যাচাই করা।",
+      "schema": [
+        "BreadcrumbList"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured — Ahrefs and OpenSEO credits exhausted 2026-12-01",
+      "volumeNote": "Index page for the FOC blog series (client request, 2026-11-25). Editorial list, deliberately unlike kk8bd.site card grid.",
+      "en": {
+        "title": "KK8 Review Blog — Guides & Analysis | Bangladesh",
+        "h1": "KK8 Review Blog — Guides and Analysis for Players in Bangladesh",
+        "meta": "Answers to the questions players in Bangladesh ask about KK8: safety, avoiding scams, payments and offer conditions — every fact checked on the official platform the day it is published."
+      }
+    },
+    {
+      "slug": "blog/fake-kk8-customer-service",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-01",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 telegram",
+      "secondary": [
+        "kk8 whatsapp",
+        "kk8 facebook page",
+        "fake kk8 customer service",
+        "kk8 agent"
+      ],
+      "title": "ভুয়া KK8 কাস্টমার সার্ভিস চেনার উপায় — টেলিগ্রাম, হোয়াটসঅ্যাপ ও ফেসবুক | বাংলাদেশ",
+      "h1": "KK8 টেলিগ্রাম, হোয়াটসঅ্যাপ ও ফেসবুক: ভুয়া কাস্টমার সার্ভিস চেনার উপায়",
+      "meta": "KK8-এর অফিসিয়াল টেলিগ্রাম, ফেসবুক ও ইনস্টাগ্রাম কোনগুলো, হোয়াটসঅ্যাপে \"KK8 এজেন্ট\" কেন সন্দেহজনক, আর ভুয়া সাপোর্ট অ্যাকাউন্ট চেনার ছয়টি লক্ষণ — বাংলাদেশের প্লেয়ারদের জন্য।",
+      "excerpt": "টেলিগ্রাম, হোয়াটসঅ্যাপ ও ফেসবুকে \"KK8 সাপোর্ট\" নামে প্রতারণা বাড়ছে। অফিসিয়াল চ্যানেল কোনগুলো, ভুয়া অ্যাকাউন্ট চেনার ছয়টি লক্ষণ, আর প্রতারিত হলে কী করবেন।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured — Ahrefs and OpenSEO credits exhausted 2026-12-01",
+      "verified": "2026-12-01 on prekk8.com/bd/: side menu Social Media + footer icons = Instagram kk8bd_official, Facebook KK8BD.Official, Telegram KK8bdOfficial (captured via the click targets); no WhatsApp anywhere on homepage/menu/footer; Contact Us needs login; login page = UID + password, Forgot UID?/Forgot Password?, tip not to share username/password.",
+      "en": {
+        "title": "Fake KK8 Customer Service: Telegram, WhatsApp & Facebook | Bangladesh",
+        "h1": "KK8 Telegram, WhatsApp and Facebook: How to Spot Fake Customer Service",
+        "meta": "Which KK8 Telegram, Facebook and Instagram accounts are official, why a \"KK8 agent\" on WhatsApp is a red flag, and six signs of fake support — for players in Bangladesh.",
+        "excerpt": "Scams using the name \"KK8 Support\" are spreading on Telegram, WhatsApp and Facebook. Which channels are official, six signs of a fake account, and what to do if you have been scammed."
+      }
     }
   ]
 }
